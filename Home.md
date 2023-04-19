@@ -1,4 +1,4 @@
-> > > > Welcome to the robocode1236 wiki!
+> Welcome to the robocode1236 wiki!
 
 # **Design Objectives** for the Robocode project:
 
